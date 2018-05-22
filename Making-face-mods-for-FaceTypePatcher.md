@@ -1,4 +1,4 @@
-# The issue of face
+# The issue of face mods
 
 Before talking about the issue of face mods let's talk about how skin menu treat faces. In this example I'm going to use the menu for default skin which both CM3D2 and COM3D2 have - skin_normal_normal_i_.menu
 
