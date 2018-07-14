@@ -20,7 +20,9 @@ The FaceTypePatcher fakes the model filename of mod face and passes the face fil
 
 In order for FaceTypePatcher to fake the name the model filename of face mod must have a specific name. This was necessary as to enable model to specify texture set of what face they want the game to use for their face.
 
-The patcher looks at the model filename and searches for a **facetype** keyword, if model has this keyword, the patcher will then check 3 characters to determine what face type the model has. The face type corresponds to three number that default face model have in their name i.e. face004.model has face type **004**; face006.model, has face type **006** and so on. 
+The patcher looks at the model filename and searches for a **facetype** keyword. If the model has this keyword It then check if there is a custom texture for this face, by using standard search pattern that game uses. This is done because some authors might actually want to use custom textures for default game skins.
+
+If there is no custom texture available, the patcher will then check 3 characters after **factype** keyword to determine what face type the model has. The face type corresponds to three number that default face model have in their name i.e. face004.model has face type **004**; face006.model, has face type **006** and so on. 
 
 So for example your face is a derivative of **face012.model** and you want your mod to use it's textures. In this case the filename of your model must contain **facetype012** in it's name i.e. you can call it **facetyp012_myface.model** or you can call it **myface-facetype012.model**, both names are valid for . The name of the menu file is irrelevant.
 
